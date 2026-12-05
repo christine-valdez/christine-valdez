@@ -1,4 +1,4 @@
-- 👋 Hi, I’m DoppelgangerVortex! Still somewhat new here.
+- 👋 Hi!
 - 👀 I’m interested in video game lore, animation, and electroswing music!
 - 🌱 I’m currently learning C++ webdev, and embedded systems!
 - ✨Long-term goal is to become a Disney Imagineer!
